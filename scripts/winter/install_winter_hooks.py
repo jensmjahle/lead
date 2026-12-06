@@ -81,7 +81,7 @@ METHODS = '''    # -------------------------------------------------------------
 
         if fall > 0.0 or cover > 0.0:
             LOG.info(f"Winter hook: snow fall={fall}, cover={cover}, seed={self._winter['seed']}")
-        if cover > 0.0 and hero is not None:
+        if (cover > 0.0 or fall > 0.0) and hero is not None:
             world = CarlaDataProvider.get_world()
             rig = self.lead_config.expert.sensor_rig.cameras
             latest = self._winter["sem_latest"]
@@ -110,7 +110,7 @@ METHODS = '''    # -------------------------------------------------------------
             self._winter_setup()
         winter = self._winter
         self._winter_flush_video()
-        if winter["cover"] > 0.0:
+        if winter["cover"] > 0.0 or winter["fall"] > 0.0:
             hero = CarlaDataProvider.get_hero_actor()
             if hero is not None:
                 t = hero.get_transform()
@@ -154,7 +154,7 @@ METHODS = '''    # -------------------------------------------------------------
                     fps=float(self.lead_config.expert.simulation.carla_fps), geometry=geometry,
                 )
                 winter["renderers"][camera_id] = renderer
-            if cover > 0.0:
+            if cover > 0.0 or fall > 0.0:
                 semantic = self._winter_semantic(camera_id)
             out = renderer(image, semantic, winter["pose"])
         if winter["dump_dir"] and self.step % winter["dump_every"] == 0:
