@@ -1,0 +1,701 @@
+{
+  "runs": {
+    "b2d_seed0": {
+      "ds": 89.36523040454544,
+      "rc": 94.31540909090909,
+      "success": 0.8045454545454546,
+      "n": 220,
+      "statuses": {
+        "Completed": 200,
+        "Failed - TickRuntime": 14,
+        "Failed - Agent got blocked": 6
+      }
+    },
+    "b2d_seed0_rep2": {
+      "ds": 88.96101818181818,
+      "rc": 95.29736363636363,
+      "success": 0.7727272727272727,
+      "n": 220,
+      "statuses": {
+        "Completed": 202,
+        "Failed - TickRuntime": 10,
+        "Failed - Agent got blocked": 8
+      }
+    },
+    "b2d_seed0_friction": {
+      "ds": 75.83602912272727,
+      "rc": 90.49481818181819,
+      "success": 0.5681818181818182,
+      "n": 220,
+      "statuses": {
+        "Completed": 176,
+        "Failed - Agent deviated from the route": 9,
+        "Failed - TickRuntime": 22,
+        "Failed - Agent got blocked": 13
+      }
+    },
+    "b2d_seed0_snow": {
+      "ds": 83.67659346818182,
+      "rc": 93.18036363636364,
+      "success": 0.6772727272727272,
+      "n": 220,
+      "statuses": {
+        "Completed": 194,
+        "Failed - TickRuntime": 13,
+        "Failed - Agent got blocked": 9,
+        "infra": 1,
+        "Failed - Agent deviated from the route": 3
+      }
+    },
+    "b2d_seed0_snow_friction": {
+      "ds": 70.15164675454544,
+      "rc": 86.93804545454546,
+      "success": 0.4772727272727273,
+      "n": 220,
+      "statuses": {
+        "Completed": 164,
+        "Failed - TickRuntime": 20,
+        "Failed - Agent got blocked": 24,
+        "infra": 1,
+        "Failed - Agent deviated from the route": 11
+      }
+    },
+    "b2d_seed1": {
+      "ds": 88.48951828636363,
+      "rc": 96.49954545454545,
+      "success": 0.7454545454545455,
+      "n": 220,
+      "statuses": {
+        "Completed": 206,
+        "Failed - TickRuntime": 7,
+        "Failed - Agent got blocked": 7
+      }
+    },
+    "b2d_seed2": {
+      "ds": 87.88659661818183,
+      "rc": 95.30954545454547,
+      "success": 0.740909090909091,
+      "n": 220,
+      "statuses": {
+        "Completed": 203,
+        "Failed - TickRuntime": 8,
+        "Failed - Agent got blocked": 6,
+        "Failed - Agent deviated from the route": 2,
+        "infra": 1
+      }
+    },
+    "b2d_seed1_friction": {
+      "ds": 74.9510687090909,
+      "rc": 90.89959090909092,
+      "success": 0.5227272727272727,
+      "n": 220,
+      "statuses": {
+        "Completed": 177,
+        "Failed - TickRuntime": 21,
+        "Failed - Agent got blocked": 16,
+        "Failed - Agent deviated from the route": 6
+      }
+    },
+    "b2d_seed2_friction": {
+      "ds": 75.32620577272728,
+      "rc": 91.9229090909091,
+      "success": 0.55,
+      "n": 220,
+      "statuses": {
+        "Completed": 181,
+        "Failed - TickRuntime": 22,
+        "Failed - Agent got blocked": 13,
+        "Failed - Agent deviated from the route": 4
+      }
+    }
+  },
+  "paired": {
+    "b2d_seed0_rep2 - b2d_seed0": {
+      "mean": -0.40421222272727275,
+      "ci": [
+        -2.9791245636363635,
+        2.1994009712499993
+      ],
+      "worse": 20,
+      "better": 18,
+      "equal": 182
+    },
+    "b2d_seed0_friction - b2d_seed0": {
+      "mean": -13.529201281818182,
+      "ci": [
+        -18.174381567954548,
+        -8.920756607500001
+      ],
+      "worse": 74,
+      "better": 20,
+      "equal": 126
+    },
+    "b2d_seed1_friction - b2d_seed1": {
+      "mean": -13.538449577272727,
+      "ci": [
+        -18.005150413863635,
+        -9.089603844545454
+      ],
+      "worse": 72,
+      "better": 27,
+      "equal": 121
+    },
+    "b2d_seed2_friction - b2d_seed2": {
+      "mean": -12.560390845454547,
+      "ci": [
+        -17.16759769443182,
+        -8.09152290784091
+      ],
+      "worse": 71,
+      "better": 27,
+      "equal": 122
+    },
+    "b2d_seed0_snow - b2d_seed0": {
+      "mean": -5.688636936363637,
+      "ci": [
+        -9.501935261590909,
+        -1.8605524829545463
+      ],
+      "worse": 47,
+      "better": 22,
+      "equal": 151
+    },
+    "b2d_seed0_snow_friction - b2d_seed0": {
+      "mean": -19.21358365,
+      "ci": [
+        -24.30574845931818,
+        -14.277510659090911
+      ],
+      "worse": 90,
+      "better": 27,
+      "equal": 103
+    },
+    "b2d_seed0_snow_friction - b2d_seed0_friction": {
+      "mean": -5.684382368181818,
+      "ci": [
+        -9.620315550340909,
+        -1.6664690305681822
+      ],
+      "worse": 59,
+      "better": 46,
+      "equal": 115
+    },
+    "b2d_seed0_snow_friction - b2d_seed0_snow": {
+      "mean": -13.52494671363636,
+      "ci": [
+        -18.104926737954546,
+        -9.08664817534091
+      ],
+      "worse": 78,
+      "better": 30,
+      "equal": 112
+    }
+  },
+  "seeds": {
+    "clear": [
+      89.36523040454544,
+      88.48951828636363,
+      87.88659661818183
+    ],
+    "friction": [
+      75.83602912272727,
+      74.9510687090909,
+      75.32620577272728
+    ],
+    "clear_mean": 88.58044843636362,
+    "clear_sd": 0.7434989493457729,
+    "friction_mean": 75.37110120151516,
+    "friction_sd": 0.4441851337791442,
+    "d_per_seed": [
+      -13.529201281818175,
+      -13.53844957727273,
+      -12.560390845454549
+    ],
+    "friction_pooled": {
+      "mean": -13.209347234848483,
+      "ci": [
+        -15.824805087803028,
+        -10.59317962409091
+      ],
+      "n": 660
+    },
+    "worse_all_three": 44
+  },
+  "two_by_two": {
+    "snow (main)": {
+      "mean": -5.686509652272727,
+      "ci": [
+        -8.62411845403409,
+        -2.6831877375568194
+      ]
+    },
+    "friction (main)": {
+      "mean": -13.527073997727273,
+      "ci": [
+        -17.389017690056818,
+        -9.805543765170457
+      ]
+    },
+    "interaction": {
+      "mean": 0.004254568181818673,
+      "ci": [
+        -4.992348828181818,
+        5.034750314545453
+      ]
+    },
+    "cells": {
+      "clear": 89.36523040454544,
+      "snow": 83.67659346818182,
+      "friction": 75.83602912272727,
+      "snow_friction": 70.15164675454544,
+      "additive_prediction": 70.14739218636365
+    }
+  },
+  "scenarios": {
+    "ParkingCutIn": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 100.0,
+      "friction": 84.3025778,
+      "snow_friction": 100.0,
+      "friction_effect_3seeds": -5.232474066666667
+    },
+    "ParkedObstacle": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 100.0,
+      "friction": 92.0,
+      "snow_friction": 92.0,
+      "friction_effect_3seeds": -8.388613999999999
+    },
+    "HazardAtSideLane": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 92.0,
+      "friction": 100.0,
+      "snow_friction": 100.0,
+      "friction_effect_3seeds": -4.266666666666667
+    },
+    "ConstructionObstacleTwoWays": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 68.4642652,
+      "friction": 16.317616,
+      "snow_friction": 22.0802318,
+      "friction_effect_3seeds": -70.983559
+    },
+    "AccidentTwoWays": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 86.5688,
+      "friction": 68.978944,
+      "snow_friction": 69.89248,
+      "friction_effect_3seeds": -22.763385333333332
+    },
+    "ParkingExit": {
+      "n": 5,
+      "clear": 60.0,
+      "snow": 60.5476366,
+      "friction": 26.655727000000002,
+      "snow_friction": 20.7817612,
+      "friction_effect_3seeds": -43.50813246666667
+    },
+    "SignalizedJunctionRightTurn": {
+      "n": 5,
+      "clear": 92.0,
+      "snow": 76.0,
+      "friction": 63.2,
+      "snow_friction": 63.2,
+      "friction_effect_3seeds": -20.8
+    },
+    "OppositeVehicleRunningRedLight": {
+      "n": 5,
+      "clear": 88.23400000000001,
+      "snow": 100.0,
+      "friction": 83.6149272,
+      "snow_friction": 83.7937122,
+      "friction_effect_3seeds": -15.484616533333332
+    },
+    "NonSignalizedJunctionLeftTurn": {
+      "n": 5,
+      "clear": 71.4048,
+      "snow": 67.812,
+      "friction": 100.0,
+      "snow_friction": 46.6105336,
+      "friction_effect_3seeds": 11.8848
+    },
+    "NonSignalizedJunctionRightTurn": {
+      "n": 5,
+      "clear": 87.04400000000001,
+      "snow": 60.7054794,
+      "friction": 92.0,
+      "snow_friction": 69.2672322,
+      "friction_effect_3seeds": 3.518666666666667
+    },
+    "OppositeVehicleTakingPriority": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 56.79600000000001,
+      "friction": 59.448,
+      "snow_friction": 39.744309,
+      "friction_effect_3seeds": -20.874203266666665
+    },
+    "VehicleTurningRoute": {
+      "n": 5,
+      "clear": 74.924,
+      "snow": 100.0,
+      "friction": 57.0732,
+      "snow_friction": 31.177500000000002,
+      "friction_effect_3seeds": -39.943763800000006
+    },
+    "VehicleTurningRoutePedestrian": {
+      "n": 5,
+      "clear": 85.0,
+      "snow": 58.007999999999996,
+      "friction": 68.48062519999999,
+      "snow_friction": 65.0864672,
+      "friction_effect_3seeds": -23.520658400000002
+    },
+    "EnterActorFlow": {
+      "n": 5,
+      "clear": 51.02241840000001,
+      "snow": 59.4668,
+      "friction": 71.2216,
+      "snow_friction": 84.0,
+      "friction_effect_3seeds": 12.671009999999997
+    },
+    "BlockedIntersection": {
+      "n": 5,
+      "clear": 70.05199999999999,
+      "snow": 84.0,
+      "friction": 84.0,
+      "snow_friction": 80.4,
+      "friction_effect_3seeds": 7.2540000000000004
+    },
+    "MergerIntoSlowTraffic": {
+      "n": 5,
+      "clear": 97.7165272,
+      "snow": 92.0,
+      "friction": 89.72307140000001,
+      "snow_friction": 88.45,
+      "friction_effect_3seeds": -8.461646799999999
+    },
+    "HighwayCutIn": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 100.0,
+      "friction": 92.0,
+      "snow_friction": 100.0,
+      "friction_effect_3seeds": 0.0
+    },
+    "VanillaSignalizedTurnEncounterRedLight": {
+      "n": 5,
+      "clear": 94.0,
+      "snow": 78.7244,
+      "friction": 52.02089959999999,
+      "snow_friction": 55.8716314,
+      "friction_effect_3seeds": -39.7100604
+    },
+    "VanillaNonSignalizedTurn": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 88.979633,
+      "friction": 84.88624539999999,
+      "snow_friction": 76.3806472,
+      "friction_effect_3seeds": -15.441016333333332
+    },
+    "VanillaNonSignalizedTurnEncounterStopsign": {
+      "n": 5,
+      "clear": 84.046,
+      "snow": 63.8087432,
+      "friction": 48.4203002,
+      "snow_friction": 48.5428868,
+      "friction_effect_3seeds": -12.3870376
+    },
+    "ConstructionObstacle": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 79.27799999999999,
+      "friction": 100.0,
+      "snow_friction": 92.0,
+      "friction_effect_3seeds": -5.333333333333333
+    },
+    "Accident": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 100.0,
+      "friction": 82.55799999999999,
+      "snow_friction": 76.1486268,
+      "friction_effect_3seeds": -30.879715599999997
+    },
+    "ParkedObstacleTwoWays": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 76.37,
+      "friction": 68.062414,
+      "snow_friction": 63.3004,
+      "friction_effect_3seeds": -27.572674066666668
+    },
+    "StaticCutIn": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 88.036,
+      "friction": 100.0,
+      "snow_friction": 61.044399999999996,
+      "friction_effect_3seeds": 2.6666666666666665
+    },
+    "InvadingTurn": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 99.39613899999999,
+      "friction": 88.5672394,
+      "snow_friction": 91.21659059999999,
+      "friction_effect_3seeds": -14.553054466666666
+    },
+    "CrossingBicycleFlow": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 72.0,
+      "friction": 92.0,
+      "snow_friction": 66.6817908,
+      "friction_effect_3seeds": -2.6666666666666665
+    },
+    "ParkingCrossingPedestrian": {
+      "n": 5,
+      "clear": 90.0,
+      "snow": 100.0,
+      "friction": 100.0,
+      "snow_friction": 81.3778094,
+      "friction_effect_3seeds": 10.0
+    },
+    "YieldToEmergencyVehicle": {
+      "n": 5,
+      "clear": 70.0,
+      "snow": 70.0,
+      "friction": 70.0,
+      "snow_friction": 70.0,
+      "friction_effect_3seeds": 0.0
+    },
+    "HazardAtSideLaneTwoWays": {
+      "n": 5,
+      "clear": 86.50232,
+      "snow": 92.0,
+      "friction": 54.6752198,
+      "snow_friction": 57.44300080000001,
+      "friction_effect_3seeds": -32.00612653333334
+    },
+    "VehicleOpensDoorTwoWays": {
+      "n": 5,
+      "clear": 74.22,
+      "snow": 92.0,
+      "friction": 47.887521,
+      "snow_friction": 48.1513742,
+      "friction_effect_3seeds": -28.989193266666664
+    },
+    "HardBreakRoute": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 90.0088896,
+      "friction": 57.5760164,
+      "snow_friction": 35.4576728,
+      "friction_effect_3seeds": -38.865978266666666
+    },
+    "ControlLoss": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 100.0,
+      "friction": 85.38972,
+      "snow_friction": 80.1900712,
+      "friction_effect_3seeds": -11.904649666666666
+    },
+    "SignalizedJunctionLeftTurn": {
+      "n": 5,
+      "clear": 67.8876722,
+      "snow": 64.3168,
+      "friction": 49.3868,
+      "snow_friction": 76.0,
+      "friction_effect_3seeds": -13.652690733333335
+    },
+    "PedestrianCrossing": {
+      "n": 5,
+      "clear": 71.614,
+      "snow": 76.4557006,
+      "friction": 82.0008,
+      "snow_friction": 73.6181086,
+      "friction_effect_3seeds": 4.795866666666665
+    },
+    "VanillaSignalizedTurnEncounterGreenLight": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 100.0,
+      "friction": 70.48998780000001,
+      "snow_friction": 69.240387,
+      "friction_effect_3seeds": -24.618549
+    },
+    "SequentialLaneChange": {
+      "n": 5,
+      "clear": 92.0,
+      "snow": 100.0,
+      "friction": 92.0,
+      "snow_friction": 92.4316144,
+      "friction_effect_3seeds": -4.7756012
+    },
+    "DynamicObjectCrossing": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 90.0,
+      "friction": 80.0,
+      "snow_friction": 50.774698799999996,
+      "friction_effect_3seeds": -20.0
+    },
+    "HighwayExit": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 77.5408,
+      "friction": 95.228,
+      "snow_friction": 84.1971458,
+      "friction_effect_3seeds": 0.2667999999999999
+    },
+    "InterurbanAdvancedActorFlow": {
+      "n": 5,
+      "clear": 84.32000000000001,
+      "snow": 100.0,
+      "friction": 100.0,
+      "snow_friction": 92.0,
+      "friction_effect_3seeds": 10.56
+    },
+    "MergerIntoSlowTrafficV2": {
+      "n": 5,
+      "clear": 92.0,
+      "snow": 84.0,
+      "friction": 84.0,
+      "snow_friction": 72.6764766,
+      "friction_effect_3seeds": -1.5652024666666673
+    },
+    "InterurbanActorFlow": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 100.0,
+      "friction": 89.86800000000001,
+      "snow_friction": 96.316,
+      "friction_effect_3seeds": -13.358566666666666
+    },
+    "T_Junction": {
+      "n": 5,
+      "clear": 100.0,
+      "snow": 86.314026,
+      "friction": 69.7706292,
+      "snow_friction": 65.1268968,
+      "friction_effect_3seeds": -33.41605173333333
+    },
+    "NonSignalizedJunctionLeftTurnEnterFlow": {
+      "n": 5,
+      "clear": 77.924,
+      "snow": 72.172,
+      "friction": 77.6,
+      "snow_friction": 78.0,
+      "friction_effect_3seeds": 5.028666666666664
+    },
+    "SignalizedJunctionLeftTurnEnterFlow": {
+      "n": 5,
+      "clear": 70.1584,
+      "snow": 78.0,
+      "friction": 65.3812,
+      "snow_friction": 76.0,
+      "friction_effect_3seeds": 6.066133333333333
+    }
+  },
+  "infractions": {
+    "b2d_seed0": {
+      "vehicle_blocked": 6,
+      "collisions_vehicle": 21,
+      "outside_route_lanes": 3,
+      "route_dev": 1,
+      "red_light": 1,
+      "yield_emergency_vehicle_infractions": 5,
+      "collisions_pedestrian": 3
+    },
+    "b2d_seed0_rep2": {
+      "vehicle_blocked": 8,
+      "collisions_vehicle": 28,
+      "route_dev": 2,
+      "red_light": 1,
+      "yield_emergency_vehicle_infractions": 5,
+      "collisions_pedestrian": 4
+    },
+    "b2d_seed0_snow": {
+      "collisions_vehicle": 40,
+      "outside_route_lanes": 12,
+      "vehicle_blocked": 9,
+      "red_light": 6,
+      "collisions_layout": 2,
+      "stop_infraction": 3,
+      "yield_emergency_vehicle_infractions": 5,
+      "collisions_pedestrian": 6,
+      "route_dev": 4
+    },
+    "b2d_seed0_friction": {
+      "collisions_layout": 40,
+      "collisions_vehicle": 66,
+      "route_dev": 13,
+      "vehicle_blocked": 13,
+      "outside_route_lanes": 25,
+      "stop_infraction": 6,
+      "yield_emergency_vehicle_infractions": 5,
+      "red_light": 2,
+      "collisions_pedestrian": 4
+    },
+    "b2d_seed0_snow_friction": {
+      "collisions_layout": 49,
+      "collisions_vehicle": 74,
+      "vehicle_blocked": 24,
+      "outside_route_lanes": 39,
+      "red_light": 5,
+      "stop_infraction": 7,
+      "yield_emergency_vehicle_infractions": 5,
+      "route_dev": 15,
+      "collisions_pedestrian": 7
+    },
+    "b2d_seed1_friction": {
+      "collisions_layout": 43,
+      "outside_route_lanes": 29,
+      "collisions_vehicle": 64,
+      "vehicle_blocked": 16,
+      "stop_infraction": 7,
+      "yield_emergency_vehicle_infractions": 5,
+      "route_dev": 9,
+      "red_light": 3,
+      "collisions_pedestrian": 4
+    },
+    "b2d_seed2_friction": {
+      "collisions_vehicle": 71,
+      "collisions_layout": 41,
+      "outside_route_lanes": 32,
+      "vehicle_blocked": 13,
+      "stop_infraction": 7,
+      "yield_emergency_vehicle_infractions": 5,
+      "collisions_pedestrian": 6,
+      "red_light": 3,
+      "route_dev": 6
+    },
+    "b2d_seed1": {
+      "collisions_vehicle": 37,
+      "vehicle_blocked": 7,
+      "outside_route_lanes": 2,
+      "red_light": 3,
+      "yield_emergency_vehicle_infractions": 5,
+      "collisions_pedestrian": 3,
+      "stop_infraction": 1
+    },
+    "b2d_seed2": {
+      "collisions_vehicle": 34,
+      "vehicle_blocked": 6,
+      "outside_route_lanes": 5,
+      "red_light": 1,
+      "yield_emergency_vehicle_infractions": 5,
+      "collisions_pedestrian": 3,
+      "route_dev": 6,
+      "collisions_layout": 1
+    }
+  }
+}
